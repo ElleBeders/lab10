@@ -1,0 +1,15 @@
+program Test;
+var 
+    x: integer;
+    arr: array[1..10] of integer;
+
+procedure MyProc(a: integer);
+begin
+    a := a + 1;
+end;
+
+begin
+    x := 5;
+    arr[x] := 10;
+    MyProc(x);
+end.
